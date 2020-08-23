@@ -5,6 +5,7 @@ There is a lack of consistency in the information that is represented for each p
 * Image
 * Party
 * Email
+
 Sometimes included are:
 * Date of birth
 * Parents
