@@ -40,3 +40,27 @@ Um tingmenn ætla at seta fram broytingaruppskot til 2. ella 3. viðgerð, verð
 
 ## Uppskot til ríkislógartilmæli
 Uppskot til ríkislógartilmæli verða viðgjørd á sama hátt sum uppskot til løgtingslógir. Einasti munur er, at  endaliga  úrslitið  verður  ikki  kunngjørt  alment,  men  fráboðað  ríkismyndugleikunum  av  løgmanni. Tað    samtykta    uppskotið    er    ikki    bindandi    fyri    borgaran,    men    eitt    óbindandi    tilmæli    til ríkismyndugleikarnar um at seta eina lóg í gildi í Føroyum.
+
+# Frágreiðingar og fyrispurningar
+**Frágreiðingar**
+Løgmaður  leggur  fram  ólavsøkufrágreiðing  ólavsøkudag,  og  landsstýrismenn  kunnu  eisini  leggja  fyri tingið  frágreiðing  til  umrøðu.  Málið  verður  umrøtt,  men  eingin  niðurstøða  verður  gjørd,  og  atkvøtt verður ikki í málinum.
+
+## Munnligir fyrispurningar
+Tingmenn hava  regluliga  høvi at  seta  løgmanni ella  landsstýrismonnum  munnligar fyrispurningar, har setast kunnu stutt og nágreiniliga orðaðir fyrispurningar um almenn viðurskifti.
+
+Tingmenn kunnu eisini seta nevndarformanni fyrispurning um, hvussu gongst at viðgera ávíst mál, sum er beint nevndini til viðgerðar,men sum einki álit er latið í enn.
+
+Hóast  heitið  munnligir  fyrispurningar,  so  skal  spurningurin  orðast  skrivliga  og  sendast  umsiting tingsins  á logting@logting.fodagin  fyri  innan  kl.  09.30.  (Sí  skjal  um  leiðreglur  fyri  munnligar fyrispurningar).
+
+## Ófráboðaðir fyrispurningar
+Tingmenn  hava  regluliga  høvi  at  seta  løgmanni  ella  landsstýrismonnum  ófráboðaðar  fyrispurningar. Setast  kunnu  tá  spurningar,  sum  tann  spurdi  ikki  kennir  frammanundan,  og  sum  skulusvarast beinanvegin.  Tá  ófráboðaðir  fyrispurningar  eru  áskrá,  spyr  løgtingsformaðurin  við  fundarbyrjan,  um nakar ynskir at seta ófráboðaðan fyrispurning.
+
+Ófráboðaðir  fyrispurningar  vara  í  mesta  lagi  1  tíma,  og  hvør  spurningur  má  í  mesta  lagi  vara  10 minuttir. Formaðurin ger av í hvørjari raðfylgju, spurningarnir verða settir.Í árskalendaranum  fyri tingsetu, sum er at  finna  á heimasíðuni, sæst,  nær munnligir  fyrispurningar og ófráboðaðir fyrispurningareru á dagsskrá.
+
+## Skrivligir fyrispurningar (§ 52 a fyrispurningar)
+Tingmenn  kunnu  frá  ólavsøku  til  jóansøku seta  løgmanni  og  landsstýrismonnum  stuttar  skrivligar spurningar,  ið  ikki  eru  settir  á  annan  hátt.  Spurningurin  verður  latin  formanninum  umvegis umsiting tingsins,  sum  síðan  sendir  hann  til  avvarðandi  landsstýrsimann.  Svarast  skal  í  seinasta  lagi  10 yrkadagar eftir, at spurningurin er innlatin. Spurningur og svar verða løgd á heimasíðuna og verða ikki umrødd í tingsalinum.Spurningar kunnu ikki setast, eftir at val er skrivað út, ella landsstýrið hevur lagt frá sær. (Sí skjal um vegleiðing til § 52 a fyrispurningar).
+
+**Skrivligir fyrispurningar**
+Ynskir  tingmaður  drúgvari  umrøðu  av  einum  almennum  máli,  ella  heldur  tingmaður  seg  ikki  kunna halda  seg  innan  karmarnar  fyri  munnligar  fyrispurningar,  kann  hann  seta  løgmanni,  landsstýrismanni og ríkisumboðsmanninum ein skrivliga orðaðan fyrispurning.
+
+Fyrispurningurin  skal  sendast umsiting  tingsins  á logting@logting.fo.  Formaðurin  sigur  tinginum  frá fyrispurninginum   á   sama   ella   næsta   fundi.   Vanliga   samtykkir   tingið   uttan   atkvøðugreiðslu,   at fyrispurningurin  skal  svarast.  Svarast  skal  í  seinasta  lagi  14  yrkadagar  eftir,  at  fyrispurningurin  er góðkendur.
