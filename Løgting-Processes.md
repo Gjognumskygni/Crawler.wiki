@@ -1,4 +1,4 @@
-The is from "Vælkomin í Løgtingið – ein praktisk vegleiðing" https://www.logting.fo/files/File/V%C3%A6lkomin%20%C3%AD%20L%C3%B8gtingi%C3%B0,%20endaligt%202019.pdf
+The tekst is from "Vælkomin í Løgtingið – ein praktisk vegleiðing" https://www.logting.fo/files/File/V%C3%A6lkomin%20%C3%AD%20L%C3%B8gtingi%C3%B0,%20endaligt%202019.pdf
 
 # Ting-og nevndarviðgerð av løgtingslógaruppskoti
 
